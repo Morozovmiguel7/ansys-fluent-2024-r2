@@ -69,3 +69,4 @@ Yes, launch with the -g flag and pass a journal with -i, for example fluent 3ddp
 Ansys and Fluent are trademarks of Ansys, Inc. This page is an unofficial quick-start reference and is not affiliated with or endorsed by Ansys, Inc.
 
 <!-- m:6ac82b22bd -->
+
